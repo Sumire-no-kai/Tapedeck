@@ -20,7 +20,7 @@ A fault configuration and its random seeds are held back during development and 
 
 ## Related project
 
-The first harness it will test is a coding agent harness written alongside it in [LLM-Applications-and-Agents](https://github.com/Sumire-no-kai/LLM-Applications-and-Agents), starting with that repository's hand-written agent loop (`Harness/01-agent-loop/agent.py`). The two projects share a task set and its graders but no code: they work together only through the model's base URL, the harness's command-line interface and plain JSON files.
+The first harness it will test is Wippen, a coding agent harness written alongside it in [LLM-Applications-and-Agents](https://github.com/Sumire-no-kai/LLM-Applications-and-Agents), starting with that repository's hand-written agent loop (`Harness/01-agent-loop/agent.py`). The two projects share a task set and its graders but no code: they work together only through the model's base URL, the harness's command-line interface and plain JSON files.
 
 ## Language
 
